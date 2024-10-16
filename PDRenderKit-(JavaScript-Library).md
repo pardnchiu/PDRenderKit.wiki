@@ -1,5 +1,3 @@
-# PDRenderKit (JavaScript Library)
-
 > PDRenderKit contains a lightweight front-end framework designed to separate the front-end user interface and data logic.
 > Improving code maintainability and readability while reducing development complexity.
 
